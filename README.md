@@ -23,7 +23,7 @@ A [Claude Code skill](https://docs.anthropic.com/en/docs/claude-code) that autom
 ### 1. Install the skill
 
 ```bash
-npx asc-locale
+npx github:AustineA/asc-locale
 ```
 
 This will:
@@ -32,8 +32,8 @@ This will:
 
 Other commands:
 ```bash
-npx asc-locale status      # Check installation status
-npx asc-locale uninstall   # Remove skill and all links
+npx github:AustineA/asc-locale status      # Check installation status
+npx github:AustineA/asc-locale uninstall   # Remove skill and all links
 ```
 
 ### 2. Get an App Store Connect API key
