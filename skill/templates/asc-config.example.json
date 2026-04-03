@@ -1,0 +1,6 @@
+{
+  "bundleId": "com.example.myapp",
+  "keyId": "YOUR_ASC_KEY_ID",
+  "issuerId": "YOUR_ASC_ISSUER_ID",
+  "keyPath": "~/.appstoreconnect/AuthKey_YOUR_ASC_KEY_ID.p8"
+}

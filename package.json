@@ -1,0 +1,34 @@
+{
+  "name": "asc-locale",
+  "version": "1.0.0",
+  "description": "Claude Code skill for App Store metadata translation and uploading",
+  "bin": {
+    "asc-locale": "./bin/install.mjs"
+  },
+  "keywords": [
+    "app-store",
+    "localization",
+    "translation",
+    "metadata",
+    "fastlane",
+    "claude-code",
+    "skill",
+    "app-store-connect",
+    "ios"
+  ],
+  "author": "AustineA",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AustineA/asc-locale"
+  },
+  "files": [
+    "bin/",
+    "skill/",
+    "README.md"
+  ],
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  }
+}
