@@ -32,9 +32,18 @@ This will:
 
 Other commands:
 ```bash
+npx github:AustineA/asc-locale update      # Install the latest version if there is one
 npx github:AustineA/asc-locale status      # Check installation status
 npx github:AustineA/asc-locale uninstall   # Remove skill and all links
 ```
+
+### Updating
+
+```bash
+npx github:AustineA/asc-locale update
+```
+
+It compares the latest commit on GitHub with the one recorded at install time. If yours is older, it clones the latest version and installs it. The installed copy is replaced, not merged, so files removed from the skill don't linger. Restart your agent afterwards.
 
 ### 2. Get an App Store Connect API key
 
